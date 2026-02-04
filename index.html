@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khan Fitness Gym - Join the Best Gym in Kalaburagi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero {
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        .btn-primary {
+            background-color: #ff6b6b;
+            border: none;
+        }
+        .btn-primary:hover {
+            background-color: #ff5252;
+        }
+        .section {
+            padding: 60px 0;
+        }
+        .gallery img, .gallery video {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .calculator {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .testimonial {
+            background-color: #343a40;
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Khan Fitness Gym</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#calculator">TDEE Calculator</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Welcome to Khan Fitness Gym</h1>
+            <p class="lead">Transform your body, boost your energy, and achieve your fitness goals in Kalaburagi's premier gym. Join us today and start your journey to a healthier you!</p>
+            <a href="#contact" class="btn btn-primary btn-lg">Join Now</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Gym in Action</h2>
+            <p class="text-center mb-5">Check out our state-of-the-art facilities, inspiring workouts, and success stories. (Photos and videos can be manually added/updated here.)</p>
+            <div class="row gallery">
+                <div class="col-md-4">
+                    <img src="https://via.placeholder.com/400x250?text=Gym+Photo+1" alt="Gym Photo 1">
+                    <video controls>
+                        <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://via.placeholder.com/400x250?text=Gym+Photo+2" alt="Gym Photo 2">
+                    <video controls>
+                        <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://via.placeholder.com/400x250?text=Gym+Photo+3" alt="Gym Photo 3">
+                    <video controls>
+                        <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+            <!-- Manual Upload Form (Simulated) -->
+            <div class="mt-5">
+                <h4>Admin: Add Photos/Videos Manually</h4>
+                <form id="uploadForm">
+                    <div class="mb-3">
+                        <label for="photoUpload" class="form-label">Upload Photo</label>
+                        <input type="file" class="form-control" id="photoUpload" accept="image/*">
+                    </div>
+                    <div class="mb-3">
+                        <label for="videoUpload" class="form-label">Upload Video</label>
+                        <input type="file" class="form-control" id="videoUpload" accept="video/*">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Upload (Simulated)</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- TDEE Calculator Section -->
+    <section id="calculator" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">TDEE Calculator</h2>
+            <p class="text-center mb-5">Calculate your Total Daily Energy Expenditure to fuel your workouts. Enter your details below.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6 calculator">
+                    <form id="tdeeForm">
+                        <div class="mb-3">
+                            <label for="age" class="form-label">Age (years)</label>
+                            <input type="number" class="form-control" id="age" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="weight" class="form-label">Weight (kg)</label>
+                            <input type="number" class="form-control" id="weight" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="height" class="form-label">Height (cm)</label>
+                            <input type="number" class="form-control" id="height" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="gender" class="form-label">Gender</label>
+                            <select class="form-control" id="gender" required>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="activity" class="form-label">Activity Level</label>
+                            <select class="form-control" id="activity" required>
+                                <option value="1.2">Sedentary (little/no exercise)</option>
+                                <option value="1.375">Lightly active (light exercise 1-3 days/week)</option>
+                                <option value="1.55">Moderately active (moderate exercise 3-5 days/week)</option>
+                                <option value="1.725">Very active (hard exercise 6-7 days/week)</option>
+                                <option value="1.9">Extra active (very hard exercise & physical job)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Calculate TDEE</button>
+                    </form>
+                    <div id="result" class="mt-3 text-center"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">What Our Members Say</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial text-center">
+                        <p>"Khan Fitness Gym changed my life! I've lost 20kg and feel amazing."</p>
+                        <cite>- Rahul K.</cite>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial text-center">
+                        <p>"Great trainers and equipment. Highly recommend!"</p>
+                        <cite>- Priya S.</cite>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial text-center">
+                        <p>"The community here is motivating. Join now!"</p>
+                        <cite>- Arjun M.</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us & Join Today</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Address</h4>
+                    <p>Bilal complex, Bus Stand Rd, opposite riyasat functional hall, MSK Mill Area, Kalaburagi, Karnataka 585103</p>
+                    <h4>Phone</h4>
+                    <p>074115 11240</p>
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Wednesday: 5:30 am – 11 pm</li>
+                        <li>Thursday: 5:30 am – 11 pm</li>
+                        <li>Friday: 5:30 am – 11 pm</li>
+                        <li>Saturday: 5:30 am – 11 pm</li>
+                        <li>Sunday: Closed</li>
+                        <li>Monday: 5:30 am – 11 pm</li>
+                        <li>Tuesday: 5:30 am – 11 pm</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Khan Fitness Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // TDEE Calculator Logic
+        document.getElementById('tdeeForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const age = parseFloat(document.getElementById('age').value);
+            const weight = parseFloat(document.getElementById('weight').value);
+            const height = parseFloat(document.getElementById('height').value);
+            const gender = document.getElementById('gender').value;
+            const activity = parseFloat(document.getElementById('activity').value);
+
+            let bmr;
+            if (gender === 'male') {
+                bmr = 10 * weight + 6.25 * height - 5 * age + 5;
+            } else {
+                bmr = 10 * weight + 6.25 * height - 5 * age - 161;
+            }
+            const tdee = bmr * activity;
+            document.getElementById('result').innerHTML = `<strong>Your estimated TDEE is: ${tdee.toFixed(0)} calories/day.</strong>`;
+        });
+
+        // Simulated Upload Alert
+        document.getElementById('uploadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Upload simulated! In a real site, this would save to a server.');
+        });
+    </script>
+</body>
+</html>
